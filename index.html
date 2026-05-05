@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>zkti(ZhongKaoTestIndex)</title>
+<style>
+  body {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 50px;
+    font-family: "Microsoft YaHei", sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<h1><a style= "text-align: center; " href= "https://www.hfzk.net.cn/">快来测测哪所高中适合你</a></h1>
+
+<div id="countdown"></div>
+
+<br><br>
+
+<h2><a style= "text-align: center; " >没有合适的怎么办？</a></h2>
+<h4>
+<a style= "text-align: center; " href= "https://www.hfzk.net.cn/">主線路🔴</a>
+<br>
+<a style= "text-align: center; " href= "https://peisong.meituan.com/app/riderRecruitmentFusion/index#/info">線路一🟢</a>
+<br>
+<a style= "text-align: center; " href= " https://zhaopin.jd.com/ ">線路二🟢</a>
+<br>
+<a style= "text-align: center; " href= " https://www.codac.org.cn/">備用線路(慎用)🟡</a>
+</h4>
+
+<script>
+  // 目标日期：2026年6月14日
+  const target = new Date(2026, 5, 14);
+  const now = new Date();
+
+  // 计算相差毫秒数 → 天数
+  const diffTime = target - now;
+  const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+  const dom = document.getElementById('countdown');
+
+  if (diffDays > 0) {
+    dom.innerHTML = ` <strong>${diffDays}</strong> 天后生成测试报告`;
+  
+  }
+</script>
+
+</body>
+</html>
